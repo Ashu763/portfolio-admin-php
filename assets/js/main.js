@@ -1,49 +1,43 @@
 //*** NAVBAR JS ***//
- 
+
 const navbar = document.getElementById("navbar");
 const toggle = document.getElementById("menu-toggle");
 const navLinksBox = document.getElementById("nav-links");
-
-/* hamburger toggle */
-toggle.addEventListener("click", () => {
- navLinksBox.classList.toggle("open");
-});
-
-/* CLOSE on scroll */
-window.addEventListener("scroll", () => {
-
- navLinksBox.classList.remove("open");
-
- /* shrink navbar */
- if(window.scrollY > 40){
-   navbar.classList.add("scrolled");
- } else {
-   navbar.classList.remove("scrolled");
- }
-
-});
-
-/* active link highlight */
+const navLinks = document.querySelectorAll(".nav-link");
 const sections = document.querySelectorAll("section");
-const links = document.querySelectorAll(".nav-link");
 
+/* Toggle Mobile Menu */
+toggle.addEventListener("click", () => {
+  navLinksBox.classList.toggle("open");
+});
+
+/* Close on Scroll + Shrink */
 window.addEventListener("scroll", () => {
 
- let current = "";
+  navLinksBox.classList.remove("open");
 
- sections.forEach(section=>{
-  const sectionTop = section.offsetTop - 120;
-  if(scrollY >= sectionTop){
-    current = section.getAttribute("id");
+  if(window.scrollY > 40){
+    navbar.classList.add("scrolled");
+  } else {
+    navbar.classList.remove("scrolled");
   }
- });
 
- links.forEach(link=>{
-  link.classList.remove("active");
-  if(link.getAttribute("href") === `#${current}`){
-   link.classList.add("active");
-  }
- });
+  /* Active Link Highlight */
+  let current = "";
+
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 120;
+    if(window.scrollY >= sectionTop){
+      current = section.getAttribute("id");
+    }
+  });
+
+  navLinks.forEach(link => {
+    link.classList.remove("active");
+    if(link.getAttribute("href") === `#${current}`){
+      link.classList.add("active");
+    }
+  });
 
 });
 //*** NAVBAR JS END ***//
