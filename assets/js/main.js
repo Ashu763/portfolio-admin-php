@@ -1,5 +1,4 @@
 //*** NAVBAR JS ***//
-/***** FINAL CLEAN NAVBAR JS *****/
 
 const navbar = document.getElementById("navbar");
 const toggle = document.getElementById("menu-toggle");

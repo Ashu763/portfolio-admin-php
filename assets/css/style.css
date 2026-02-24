@@ -59,9 +59,7 @@
   color:#2563eb;
 }
 
-/* =========================
-   HAMBURGER
-========================= */
+/*  HAMBURGER */
 
 .menu-toggle{
   display:none;
@@ -77,9 +75,7 @@
   transition:.3s;
 }
 
-/* =========================
-   MOBILE
-========================= */
+/* MOBILE*/
 
 @media(max-width:768px){
 
@@ -108,9 +104,6 @@
 }
 
    /*** NAVBAR SECTION CSS END ***/
-
-
-
 
 
   /*** HERO SECTION CSS ***/
