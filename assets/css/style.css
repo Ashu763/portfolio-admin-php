@@ -278,6 +278,7 @@
   gap: 4rem;
   position: relative;
   overflow: visible;
+  margin-bottom: 3rem;
 }
 
 /* main card */
@@ -291,11 +292,12 @@
   will-change: transform;
   position: relative;
   z-index: 1;
+  margin-bottom: 2rem;
 }
 
 .about-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 40px 80px rgba(15,23,42,0.14);
+  transform: translateY(-6px);
+  box-shadow: 0 35px 70px rgba(15,23,42,0.14);
   z-index: 10;
 }
 

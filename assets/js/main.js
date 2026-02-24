@@ -6,35 +6,39 @@ const navLinksBox = document.getElementById("nav-links");
 const navLinks = document.querySelectorAll(".nav-link");
 const sections = document.querySelectorAll("section");
 
-/* Toggle Mobile Menu */
+/* TOGGLE MOBILE MENU */
 toggle.addEventListener("click", () => {
   navLinksBox.classList.toggle("open");
+  toggle.classList.toggle("active");
 });
 
-/* Close on Scroll + Shrink */
+/* SCROLL EFFECT */
 window.addEventListener("scroll", () => {
 
+  /* close mobile menu */
   navLinksBox.classList.remove("open");
+  toggle.classList.remove("active");
 
-  if(window.scrollY > 40){
+  /* navbar shrink */
+  if (window.scrollY > 40) {
     navbar.classList.add("scrolled");
   } else {
     navbar.classList.remove("scrolled");
   }
 
-  /* Active Link Highlight */
+  /* active link highlight */
   let current = "";
 
   sections.forEach(section => {
     const sectionTop = section.offsetTop - 120;
-    if(window.scrollY >= sectionTop){
+    if (window.scrollY >= sectionTop) {
       current = section.getAttribute("id");
     }
   });
 
   navLinks.forEach(link => {
     link.classList.remove("active");
-    if(link.getAttribute("href") === `#${current}`){
+    if (link.getAttribute("href") === `#${current}`) {
       link.classList.add("active");
     }
   });
