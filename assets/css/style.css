@@ -229,6 +229,7 @@
     radial-gradient(circle at 82% 88%, rgba(99,102,241,0.14), transparent 45%),
     linear-gradient(180deg,#ffffff 0%,#f8fafc 30%,#eef2ff 60%,#e0e7ff 100%);
   position: relative;
+  overflow: visible;
 }
 
 /* glows */
@@ -266,6 +267,8 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 4rem;
+  position: relative;
+  overflow: visible;
 }
 
 /* main card */
@@ -277,11 +280,14 @@
   box-shadow: 0 28px 60px rgba(15,23,42,0.08);
   transition: transform .35s ease, box-shadow .35s ease;
   will-change: transform;
+  position: relative;
+  z-index: 1;
 }
 
 .about-card:hover {
   transform: translateY(-10px);
   box-shadow: 0 40px 80px rgba(15,23,42,0.14);
+  z-index: 10;
 }
 
 .about-card h3 {
