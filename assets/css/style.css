@@ -285,16 +285,15 @@
   border-radius: 1.4rem;
   border: 1px solid rgba(59,130,246,0.1);
   box-shadow: 0 28px 60px rgba(15,23,42,0.08);
-  transition: transform .35s ease, box-shadow .35s ease;
+ transition: transform .3s cubic-bezier(.4,0,.2,1), box-shadow .3s cubic-bezier(.4,0,.2,1);
   will-change: transform;
   position: relative;
   z-index: 1;
 }
 
 .about-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 40px 80px rgba(15,23,42,0.14);
-  z-index: 10;
+  transform: scale(1.015);
+  box-shadow: 0 38px 75px rgba(15,23,42,0.14);
 }
 
 .about-card h3 {
@@ -335,13 +334,13 @@
   border: 1px solid rgba(59,130,246,0.12);
   box-shadow: 0 16px 36px rgba(15,23,42,0.06);
   color: #334155;
-  transition: transform .3s ease, box-shadow .3s ease;
+ transition: transform .3s cubic-bezier(.4,0,.2,1), box-shadow .3s cubic-bezier(.4,0,.2,1);
   will-change: transform;
+  margin-bottom: 15px;
 }
-
 .proof-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 28px 56px rgba(59,130,246,0.22);
+  transform: scale(1.02);
+  box-shadow: 0 26px 52px rgba(59,130,246,0.22);
 }
 
 .tick {
