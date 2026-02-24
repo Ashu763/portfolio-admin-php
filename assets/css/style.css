@@ -47,42 +47,54 @@
  transform:translateY(-2px);
 }
 
-/* hamburger */
-.menu-toggle{
+
+
+
+/* ===== FINAL RESPONSIVE NAVBAR ===== */
+
+.navbar{
+ position:fixed;
+ top:0;
+ left:0;
+ width:100%;
+ z-index:999;
+ backdrop-filter: blur(18px);
+ background:rgba(255,255,255,.65);
+ transition:.35s;
+ border-bottom:1px solid rgba(0,0,0,.06);
+}
+
+.navbar.scrolled{
+ padding:6px 0;
+ box-shadow:0 6px 25px rgba(0,0,0,.08);
+}
+
+.mobile-menu{
+ position:absolute;
+ top:70px;
+ right:20px;
+ width:240px;
+ background:white;
+ border-radius:14px;
+ box-shadow:0 12px 30px rgba(0,0,0,.12);
+ padding:20px;
  display:none;
  flex-direction:column;
- gap:5px;
- cursor:pointer;
+ gap:16px;
 }
 
-.menu-toggle span{
- width:25px;
- height:3px;
- background:#1e293b;
- border-radius:3px;
+.mobile-menu.show{
+ display:flex;
 }
 
-/* MOBILE */
-@media(max-width:768px){
-
- .menu-toggle{ display:flex; }
-
- .nav-links{
-  position:absolute;
-  top:70px;
-  right:20px;
-  flex-direction:column;
-  background:white;
-  padding:20px;
-  border-radius:12px;
-  box-shadow:0 20px 40px rgba(0,0,0,.12);
-  display:none;
- }
-
- .nav-links.open{
-  display:flex;
- }
+/* hover card */
+.card{
+ transition:.35s;
 }
+.card:hover{
+ transform:translateY(-6px);
+}
+
    /*** NAVBAR SECTION CSS END ***/
 
 
