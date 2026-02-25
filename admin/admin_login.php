@@ -1,13 +1,14 @@
 <?php
 session_start();
 
-// Agar already login hai to direct admin panel
+
+require_once "../connection.php";
+
 if (isset($_SESSION['admin_logged_in'])) {
     header("Location: admin.php");
     exit;
 }
 
-// Simple admin credentials (abhi hardcoded)
 $adminEmail = "admin@ashu.com";
 $adminPassword = "admin123";
 

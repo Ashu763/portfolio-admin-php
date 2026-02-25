@@ -3,12 +3,7 @@
 
 session_start();
 
-// Database connection
-$conn = mysqli_connect("localhost", "root", "", "job_portfolio");
-
-if (!$conn) {
-    die("Database connection failed");
-}
+require_once "connection.php";
 
 // Run only when form is submitted
 
@@ -21,7 +16,7 @@ if (isset($_POST['submit'])) {
     //  server-side validation
     if ($userName === "" || $userEmail === "" || $userMessage === "") {
         $_SESSION['error'] = "Please fill all required fields.";
-        header("Location: index.php");
+        header("Location: contact.php");
         exit;
     }
 
@@ -37,10 +32,10 @@ if (isset($_POST['submit'])) {
         $_SESSION['error'] = "Something went wrong. Please try again.";
     }
 
-    header("Location: index.php");
+    header("Location: contact.php");
     exit;
 }
 
 // Safety redirect
-header("Location: index.php");
+header("Location: contact.php");
 exit;
